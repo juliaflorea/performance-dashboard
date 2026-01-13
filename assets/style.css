@@ -1,0 +1,57 @@
+/* KPI layout and cards */
+.kpi-container {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    gap: 15px;
+}
+.kpi-card {
+    flex: 1;
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.08);
+}
+.card-title {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+.card-value {
+    font-size: 28px;
+    font-weight: bold;
+    color: #111;
+}
+
+/* Simple responsive tweaks */
+@media (max-width: 900px) {
+    .kpi-container {
+        flex-direction: column;
+    }
+    .kpi-card {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+/* ------- GRID LAYOUT ------- */
+.graph-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* ------- GRAPH CARDS ------- */
+.graph-card {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Make graphs consistent */
+.graph-card .js-plotly-plot {
+    height: 350px !important;
+}
